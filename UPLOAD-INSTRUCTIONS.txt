@@ -1,0 +1,13 @@
+GITHUB PAGES — READY TO UPLOAD
+
+Upload ALL CONTENTS of this folder to the ROOT of your GitHub Pages publishing branch. Replace the earlier test HTML and assets. Do not upload the outer folder or the ZIP file itself.
+
+19 HTML files, one assets folder, CNAME, .nojekyll and this instruction file.
+index.html is at the root. Keep .nojekyll (it is hidden on some computers).
+In GitHub Settings > Pages, use your publishing branch and /(root). Keep the custom domain truebridgecare.co.uk and HTTPS enabled. Your existing GitHub Pages DNS records can remain in place. Do NOT apply the previous Sites-domain DNS migration instructions: this release intentionally keeps GitHub Pages as the public website host.
+
+The two forms connect to the existing secure Truebridge backend on chatgpt.site. They generate reference numbers, send business notifications to info@truebridgecare.co.uk / complaints@truebridgecare.co.uk, and send the visitor a separate confirmation with their reference. No Zoho secret is present in these public files.
+
+Keep the existing Sites project, its public endpoint, DB binding and protected Zoho settings active. Do not unpublish/delete that backend. This is a GitHub frontend plus hosted backend, not a standalone static email sender. Authorised website origins: https://truebridgecare.co.uk, https://www.truebridgecare.co.uk, https://truebridgecare.github.io. Other preview domains will be rejected.
+
+After GitHub finishes publishing, hard-refresh and submit one clearly labelled test through each form. Verify both the business notification and the visitor confirmation in Zoho and check matching references. Opening index.html from your computer previews the site but intentionally cannot submit forms.
