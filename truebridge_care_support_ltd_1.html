@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truebridge Care &amp; Support LTD | Supported Passenger Transport Greater Manchester</title>
+    <meta name="description" content="Truebridge Care & Support LTD (Company Number 16997454) provides safe, person-centred supported passenger transport and Passenger Assistant accompaniment across Greater Manchester.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp accessible icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#081828',
+                            900: '#0F2942',
+                            800: '#173A5C',
+                            700: '#214E78',
+                        },
+                        teal: {
+                            800: '#095255',
+                            700: '#0D7377',
+                            600: '#108E93',
+                            50: '#EFF9F9',
+                        },
+                        amber: {
+                            600: '#D97706',
+                            500: '#F59E0B',
+                            50: '#FFFBEB',
+                        },
+                        alabaster: '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-alabaster text-slate-800 font-sans antialiased selection:bg-teal-700 selection:text-white">
+
+    <!-- Top Regulatory & Procurement Trust Bar -->
+    <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm py-2.5 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-1">
+                <span class="flex items-center gap-2 font-medium text-white">
+                    <i class="fa-solid fa-building-shield text-teal-400"></i>
+                    Companies House Registered: 16997454
+                </span>
+                <span class="hidden md:inline text-slate-500">|</span>
+                <span class="text-slate-300 font-medium">
+                    Greater Manchester Local Authority &amp; SEND Transport Specialist
+                </span>
+                <span class="hidden lg:inline text-slate-500">|</span>
+                <a href="mailto:info@truebridgecare.co.uk" class="flex items-center gap-2 text-slate-200 hover:text-amber-400 transition">
+                    <i class="fa-solid fa-envelope text-amber-500"></i>
+                    info@truebridgecare.co.uk
+                </a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button onclick="openCapabilityModal()" class="text-teal-300 hover:text-white font-semibold underline underline-offset-4 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-file-shield"></i>
+                    View Supplier Capability Statement
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Identity -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-navy-900 to-teal-700 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 16c4-6 14-6 18 0"/>
+                            <path d="M6 16v3M18 16v3M12 11.5v7.5"/>
+                            <circle cx="12" cy="6" r="2.5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-navy-900 block leading-none">
+                            Truebridge
+                        </span>
+                        <span class="text-xs font-semibold tracking-wider uppercase text-teal-700 block mt-1">
+                            Care &amp; Support LTD
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#care-foundation" class="hover:text-teal-700 transition py-2">Care-Led Foundation</a>
+                    <a href="#services" class="hover:text-teal-700 transition py-2">Framework Services</a>
+                    <a href="#service-model" class="hover:text-teal-700 transition py-2">Safe Handover Protocol</a>
+                    <a href="#governance" class="hover:text-teal-700 transition py-2">Governance &amp; Compliance</a>
+                </nav>
+
+                <!-- Primary Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openCapabilityModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-navy-900 font-semibold text-sm hover:bg-slate-50 transition">
+                        Capability Statement
+                    </button>
+                    <a href="#commissioning" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-semibold text-sm shadow-sm transition flex items-center gap-2">
+                        <span>Commissioning Enquiries</span>
+                        <i class="fa-solid fa-arrow-right text-xs text-amber-400"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-3 rounded-xl text-navy-900 hover:bg-slate-100 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#care-foundation" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-teal-50 hover:text-teal-700">Care-Led Foundation</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-teal-50 hover:text-teal-700">Framework Services</a>
+            <a href="#service-model" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-teal-50 hover:text-teal-700">Safe Handover Protocol</a>
+            <a href="#governance" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-semibold text-slate-800 hover:bg-teal-50 hover:text-teal-700">Governance &amp; Compliance</a>
+            <div class="pt-3 grid grid-cols-1 gap-2.5">
+                <button onclick="toggleMobileMenu(); openCapabilityModal();" class="w-full py-3 rounded-xl border border-slate-300 text-navy-900 font-semibold text-sm">
+                    View Supplier Capability Statement
+                </button>
+                <a href="#commissioning" onclick="toggleMobileMenu()" class="w-full py-3 rounded-xl bg-navy-900 text-white font-semibold text-sm text-center">
+                    Commissioning &amp; Tender Enquiries
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-navy-900 text-white pt-14 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Subtle Geometric Background Texture -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Left Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-navy-800/90 border border-teal-500/40 text-teal-200 text-xs sm:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                        Greater Manchester Supported Passenger Transport &amp; Accompaniment
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.2rem] leading-[1.15] tracking-tight text-white">
+                        Care-Led Supported Transport &amp; Accompaniment Across Greater Manchester
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+                        Truebridge Care &amp; Support LTD partners with Local Authorities, SEND commissioning teams, and prime framework contractors to deliver safe, reliable, door-to-door transport for children and young people with Special Educational Needs and Disabilities (SEND), vulnerable adults, and older people.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <button onclick="openCapabilityModal()" class="px-7 py-4 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-bold text-base shadow-lg shadow-navy-950/40 transition text-center flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-file-contract text-amber-300"></i>
+                            <span>View Supplier Capability Statement</span>
+                        </button>
+                        <a href="#commissioning" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-base transition text-center flex items-center justify-center gap-2.5">
+                            <span>Commissioning &amp; Tender Enquiries</span>
+                            <i class="fa-solid fa-arrow-right text-amber-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Key Public Sector Pillars -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-navy-800">
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-amber-400">100%</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Enhanced DBS Checked Crews</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-teal-300">Door-to-Door</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Verified Safe Handover Protocol</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-xl sm:text-2xl text-white">10 Boroughs</p>
+                            <p class="text-xs sm:text-sm text-slate-300 mt-0.5">Greater Manchester Coverage</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Column: Executive Corporate Credentials Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-200">
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Executive Credentials Summary</span>
+                                <h2 class="font-display font-bold text-lg text-navy-900">Truebridge Care &amp; Support LTD</h2>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold flex items-center gap-1.5 shrink-0">
+                                <i class="fa-solid fa-circle-check text-emerald-600"></i> Active
+                            </span>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm mb-5">
+                            <div class="flex items-start justify-between gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <span class="text-slate-500 font-medium">Companies House Number</span>
+                                <span class="font-display font-bold text-navy-900 text-right">16997454</span>
+                            </div>
+
+                            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <span class="text-slate-500 font-medium block text-xs uppercase tracking-wider mb-1">Registered Office Address</span>
+                                <span class="font-semibold text-navy-900 block">5 Scott Road, Droylsden, Manchester, England, M43 7UW</span>
+                            </div>
+
+                            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <span class="text-slate-500 font-medium">Procurement Contact</span>
+                                <a href="mailto:info@truebridgecare.co.uk" class="font-bold text-teal-700 hover:underline">info@truebridgecare.co.uk</a>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3 mb-5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-navy-900 block">Statutory Service Classification</span>
+                            <div class="p-3.5 rounded-xl bg-navy-900 text-white">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-hand-holding-heart text-teal-300 mt-1"></i>
+                                    <div>
+                                        <h3 class="font-semibold text-sm leading-snug">Non-Residential Social Care &amp; Supported Accompaniment</h3>
+                                        <p class="text-xs text-slate-300 mt-0.5">Person-centred mobility support and supervision for older people and disabled adults.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-teal-50 border border-teal-200 text-navy-900">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-people-roof text-teal-700 mt-1"></i>
+                                    <div>
+                                        <h3 class="font-semibold text-sm leading-snug">Community &amp; Specialist Support Activities</h3>
+                                        <p class="text-xs text-slate-600 mt-0.5">Supervised accompaniment for SEND learners, looked after children, and vulnerable residents.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-950 flex items-start gap-2.5">
+                            <i class="fa-solid fa-shield-heart text-amber-600 text-base mt-0.5"></i>
+                            <p class="leading-relaxed">
+                                <strong>Framework Readiness:</strong> Structured to support Local Authority council lots, Dynamic Purchasing Systems, and prime contractor subcontracting across Greater Manchester.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Care-Led Statutory Foundation -->
+    <section id="care-foundation" class="py-16 lg:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Care-Led Statutory Foundation</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-2">
+                    Beyond Conventional Transit: A Social Care Approach
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-4 leading-relaxed">
+                    Vulnerable children, young people with SEND, and older adults require patience, continuity, and trained supervision rather than standard point-to-point taxi carriage. Truebridge Care &amp; Support LTD (Company Number 16997454) embeds social care values into every stage of the journey.
+                </p>
+            </div>
+
+            <!-- Comparison / Contrast Cards -->
+            <div class="grid lg:grid-cols-12 gap-8 mb-12">
+                <!-- Left: Conventional Private Hire -->
+                <div class="lg:col-span-5 rounded-2xl border border-slate-200 bg-slate-50 p-7 sm:p-8">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 rounded-xl bg-slate-200 text-slate-600 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-taxi"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Standard Approach</span>
+                            <h3 class="font-display font-bold text-lg text-slate-700">Conventional Taxi &amp; Private Hire</h3>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-slate-600">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span>Kerb-to-kerb drop-offs with limited time or training for complex mobility or sensory needs.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span>Frequent driver rotation causing distress for autistic learners and adults living with dementia.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span>Transactional trip model focused solely on mileage rather than individual care plans.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                            <span>Informal handovers without structured safeguarding sign-off protocols.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: The Truebridge Care-Led Model -->
+                <div class="lg:col-span-7 rounded-2xl border-2 border-teal-700 bg-white p-7 sm:p-8 shadow-lg">
+                    <div class="flex items-center justify-between gap-3 mb-5">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-teal-700 text-white flex items-center justify-center text-lg shadow-sm">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Truebridge Standard</span>
+                                <h3 class="font-display font-bold text-xl text-navy-900">Person-Centred Supported Transport</h3>
+                            </div>
+                        </div>
+                        <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-teal-50 text-teal-800 text-xs font-bold border border-teal-200">
+                            Safeguarding First
+                        </span>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-slate-700">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-teal-700 mt-1"></i>
+                            <span><strong>Door-to-Door Assisted Support:</strong> Patient physical and emotional reassurance from residential threshold into vehicle and destination reception.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-teal-700 mt-1"></i>
+                            <span><strong>Specialist Passenger Assistant (PA) Accompaniment:</strong> Trained PAs dedicated to in-vehicle supervision, de-escalation, and communication support.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-teal-700 mt-1"></i>
+                            <span><strong>Crew Continuity &amp; Familiarisation:</strong> Consistent driver and PA pairings to build trust, predictability, and calm daily routines.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-teal-700 mt-1"></i>
+                            <span><strong>Verified Named-Person Handovers:</strong> Strict custody and welfare verification ensuring no vulnerable passenger is ever left unattended.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Two Statutory Classification Pillars -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="rounded-2xl border border-slate-200 bg-alabaster p-7 sm:p-8">
+                    <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Statutory Pillar 01</span>
+                    <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">Non-Residential Social Care &amp; Supported Accompaniment</h3>
+                    <p class="text-slate-700 text-sm leading-relaxed">
+                        Dedicated social support, mobility assistance, and community accompaniment for older adults and individuals living with physical, sensory, or learning disabilities, supporting dignified access to day centres, respite care, and clinical appointments.
+                    </p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 bg-alabaster p-7 sm:p-8">
+                    <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Statutory Pillar 02</span>
+                    <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">Community &amp; Specialist Support Activities</h3>
+                    <p class="text-slate-700 text-sm leading-relaxed">
+                        Structured non-residential welfare and supervised accompaniment for children and young people with SEND, looked after children in local authority care, and vulnerable service users requiring heightened safeguarding oversight.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Public Sector & Framework Service Matrix -->
+    <section id="services" class="py-16 lg:py-24 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div class="max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Public Sector &amp; Framework Service Matrix</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-2">
+                        Specialist Transport &amp; Accompaniment Lots
+                    </h2>
+                    <p class="text-slate-600 text-base mt-3 leading-relaxed">
+                        Aligned with Greater Manchester local authority transport specifications, individual Education, Health and Care Plans (EHCPs), and prime framework contractor supply chains.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div class="flex flex-wrap gap-2" role="tablist" aria-label="Service Category Filter">
+                    <button onclick="filterServices('all')" id="tab-all" class="service-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-navy-900 text-white shadow-sm transition">
+                        All Services
+                    </button>
+                    <button onclick="filterServices('children')" id="tab-children" class="service-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+                        SEND &amp; Children's Services
+                    </button>
+                    <button onclick="filterServices('adults')" id="tab-adults" class="service-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+                        Adult &amp; Older People
+                    </button>
+                    <button onclick="filterServices('partnerships')" id="tab-partnerships" class="service-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition">
+                        Framework Partnerships
+                    </button>
+                </div>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7" id="services-grid">
+                <!-- Service 1 -->
+                <article data-category="children" class="service-card bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Education &amp; Inclusion</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                            SEND Home-to-School &amp; Post-16 Transport
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Punctual, calm, and structured daily journeys for children and young people with EHCPs travelling to mainstream schools, specialist SEND academies, and post-16 colleges across Greater Manchester.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy-800">
+                        <span>Consistent Crew &amp; Route Allocation</span>
+                        <i class="fa-solid fa-shield-check text-teal-700"></i>
+                    </div>
+                </article>
+
+                <!-- Service 2 -->
+                <article data-category="children adults" class="service-card bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-user-nurse"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Dedicated Supervision</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                            Specialist Passenger Assistant (PA) Provision
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Enhanced DBS checked, safeguarding-trained Passenger Assistants providing dedicated in-vehicle supervision, sensory reassurance, communication support, and safe door-to-door accompaniment.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy-800">
+                        <span>Integrated Fleet or Standalone PA Cover</span>
+                        <i class="fa-solid fa-shield-check text-amber-600"></i>
+                    </div>
+                </article>
+
+                <!-- Service 3 -->
+                <article data-category="children" class="service-card bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-navy-900/10 text-navy-900 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-hands-holding-child"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-navy-700">Safeguarding Priority</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                            Children's Social Care &amp; Supervised Transport
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Sensitive, trauma-informed transport for looked after children, foster care transitions, supervised family contact sessions, and multi-agency appointments requiring documented custody handovers.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy-800">
+                        <span>Level 3 Safeguarding Oversight</span>
+                        <i class="fa-solid fa-shield-check text-navy-900"></i>
+                    </div>
+                </article>
+
+                <!-- Service 4 -->
+                <article data-category="adults" class="service-card bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-person-cane"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-teal-700">Independence &amp; Dignity</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                            Adult Social Care &amp; Older People Journeys
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Respectful, unhurried transport supporting older people, individuals living with dementia, and adults with physical or learning disabilities to maintain independence and social connection.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy-800">
+                        <span>Dementia-Aware Door-to-Door Care</span>
+                        <i class="fa-solid fa-shield-check text-teal-700"></i>
+                    </div>
+                </article>
+
+                <!-- Service 5 -->
+                <article data-category="adults children" class="service-card bg-white rounded-2xl p-7 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-hospital-user"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Community &amp; Wellbeing</span>
+                        <h3 class="font-display font-bold text-xl text-navy-900 mt-1 mb-3">
+                            Day Centres, Respite &amp; Clinical Appointments
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Dependable supported journeys to local authority day centres, short-break respite facilities, hospital outpatient appointments, and structured community inclusion activities.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy-800">
+                        <span>Scheduled &amp; Ad-Hoc Referral Capacity</span>
+                        <i class="fa-solid fa-shield-check text-amber-600"></i>
+                    </div>
+                </article>
+
+                <!-- Service 6: Framework Subcontracting Card -->
+                <article data-category="partnerships" class="service-card bg-navy-900 text-white rounded-2xl p-7 border border-navy-800 shadow-md flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl mb-5">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Supply Chain &amp; Council Lots</span>
+                        <h3 class="font-display font-bold text-xl text-white mt-1 mb-3">
+                            Subcontracting &amp; Prime Contractor Partnerships
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-5">
+                            Delivering individual council lots across Greater Manchester and partnering with established prime framework contractors to provide compliant, high-care local fleet and PA capacity.
+                        </p>
+                    </div>
+                    <a href="#commissioning" class="pt-4 border-t border-navy-800 flex items-center justify-between text-xs font-bold text-teal-300 hover:text-white transition">
+                        <span>Discuss Lot Delivery &amp; Subcontracting</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 4-Stage Safe Handover Protocol -->
+    <section id="service-model" class="py-16 lg:py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Operational Safeguarding Workflow</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-2">
+                    Our 4-Stage Safe Handover Protocol
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-4 leading-relaxed">
+                    Every journey is governed by a clear four-stage safeguarding protocol that eliminates handover risk, supports passenger predictability, and provides full accountability for local authority commissioners.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="relative p-6 rounded-2xl bg-alabaster border border-slate-200">
+                    <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">
+                        01
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Pre-Journey Brief &amp; Familiarisation</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Before transport commences, we review passenger risk profiles, mobility aids, communication needs, and sensory triggers with families, schools, and social workers.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative p-6 rounded-2xl bg-alabaster border border-slate-200">
+                    <div class="w-10 h-10 rounded-full bg-teal-700 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">
+                        02
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Door-to-Door Assisted Boarding</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Uniformed, ID-verified personnel attend the residential threshold, provide calm verbal and physical assistance, and verify seatbelts, harnesses, or wheelchair restraints.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative p-6 rounded-2xl bg-alabaster border border-slate-200">
+                    <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">
+                        03
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Supervised Calm Transit</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Continuous in-vehicle supervision and reassurance along planned routes, maintaining consistent crew pairings to reduce travel anxiety and support positive behaviour.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative p-6 rounded-2xl bg-alabaster border border-slate-200">
+                    <div class="w-10 h-10 rounded-full bg-amber-600 text-white font-display font-extrabold text-sm flex items-center justify-center mb-4">
+                        04
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Verified Named-Person Handover</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Passengers are accompanied directly to authorised school staff, day-centre coordinators, or named carers. No passenger is ever left unattended at a kerbside.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Governance, Safeguarding & Compliance Grid -->
+    <section id="governance" class="py-16 lg:py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Due Diligence &amp; Quality Assurance</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white leading-tight">
+                    Governance &amp; Compliance Standards
+                </h2>
+                <p class="text-slate-300 text-base leading-relaxed">
+                    Truebridge Care &amp; Support LTD operates to rigorous recruitment, safeguarding, fleet, and data protection standards designed to meet Greater Manchester local authority procurement scrutiny.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Governance Item 1 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-teal-600/20 text-teal-300 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-id-card-clip"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Enhanced DBS Checks (Child &amp; Adult Workforce)</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Safer recruitment vetting including Enhanced DBS disclosures across both Child and Adult Barred Lists, DBS Update Service registration, right-to-work verification, and full reference checks.
+                    </p>
+                </div>
+
+                <!-- Governance Item 2 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Safeguarding Level 2/3 &amp; SEND Awareness</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Mandatory Safeguarding Children and Adults training for all operational crew, autism and dementia awareness, positive behaviour support, and Designated Safeguarding Lead Level 3 oversight.
+                    </p>
+                </div>
+
+                <!-- Governance Item 3 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-teal-600/20 text-teal-300 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Licensing &amp; Fleet Compliance</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Adherence to Greater Manchester local authority driver and vehicle licensing rules, scheduled safety inspections, daily walkaround checks, and clean, well-maintained accessible vehicles.
+                    </p>
+                </div>
+
+                <!-- Governance Item 4 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-file-contract"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Comprehensive Public &amp; Employer Liability Insurance</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Dedicated Hire and Reward motor fleet insurance, Public Liability cover, and Employers' Liability insurance structured specifically for supported passenger transport contracts.
+                    </p>
+                </div>
+
+                <!-- Governance Item 5 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-teal-600/20 text-teal-300 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Risk Assessments &amp; Incident Reporting</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Dynamic route and passenger risk assessments, emergency contingency plans, and auditable safeguarding and incident escalation reporting to local authority contract officers.
+                    </p>
+                </div>
+
+                <!-- Governance Item 6 -->
+                <div class="p-6 rounded-2xl bg-navy-800/80 border border-navy-700">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Data Protection &amp; UK GDPR Compliance</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Strict information governance protecting sensitive pupil, EHCP, and adult social care records in full accordance with the UK General Data Protection Regulation and Data Protection Act 2018.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-8 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-sm text-slate-300">
+                    Need a concise summary of our corporate registration and compliance posture for your procurement records?
+                </p>
+                <button onclick="openCapabilityModal()" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-sm transition inline-flex items-center gap-2 shadow-md shrink-0">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span>View Supplier Capability Statement</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Commissioning & Procurement Enquiry Section -->
+    <section id="commissioning" class="py-16 lg:py-24 bg-alabaster">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                <!-- Left Column: Direct Contact Details & 10 Boroughs Coverage -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Commissioning &amp; Partnerships</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900">
+                        Engage With Our Commissioning Team
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        We welcome enquiries from Local Authority Procurement Officers, SEND Transport Coordinators, Adult and Children's Social Care Commissioners, and Prime Framework Contractors seeking reliable Greater Manchester delivery capacity.
+                    </p>
+
+                    <!-- Direct Contact Details Card -->
+                    <div class="p-6 rounded-2xl bg-navy-900 text-white space-y-3.5 shadow-md">
+                        <p class="text-xs font-bold uppercase tracking-wider text-teal-300">Official Corporate Contact</p>
+                        <p class="font-display font-bold text-lg">Truebridge Care &amp; Support LTD</p>
+                        <div class="text-sm text-slate-300 space-y-2.5 pt-1">
+                            <p class="flex items-center gap-3">
+                                <i class="fa-solid fa-building-shield text-amber-400 w-4"></i>
+                                <span>Companies House Number: <strong class="text-white">16997454</strong></span>
+                            </p>
+                            <p class="flex items-start gap-3">
+                                <i class="fa-solid fa-location-dot text-amber-400 w-4 mt-1"></i>
+                                <span>5 Scott Road, Droylsden, Manchester, England, M43 7UW</span>
+                            </p>
+                            <p class="flex items-center gap-3">
+                                <i class="fa-solid fa-envelope text-amber-400 w-4"></i>
+                                <a href="mailto:info@truebridgecare.co.uk" class="text-white font-semibold hover:text-amber-300 underline underline-offset-4 transition">
+                                    info@truebridgecare.co.uk
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Greater Manchester 10 Boroughs Coverage Card -->
+                    <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <h3 class="font-display font-bold text-base text-navy-900 flex items-center gap-2 mb-3">
+                            <i class="fa-solid fa-map-location-dot text-teal-700"></i>
+                            <span>Greater Manchester Borough Coverage</span>
+                        </h3>
+                        <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
+                            Operating from our Droylsden base across all 10 Greater Manchester local authority areas:
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">Trafford</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">Manchester</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-xs font-semibold">Tameside</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Salford</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Stockport</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Oldham</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Rochdale</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Bury</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Bolton</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Wigan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Commissioning Enquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-2xl p-6 sm:p-10 border border-slate-200 shadow-lg">
+                        <h3 class="font-display font-bold text-2xl text-navy-900 mb-2">
+                            Commissioning &amp; Procurement Enquiry Form
+                        </h3>
+                        <p class="text-sm text-slate-600 mb-6">
+                            Complete the details below to prepare a structured commissioning email directly to <a href="mailto:info@truebridgecare.co.uk" class="font-semibold text-teal-700 hover:underline">info@truebridgecare.co.uk</a>.
+                        </p>
+
+                        <form id="enquiry-form" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="enquirer-org" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                        Organisation / Council / Prime Contractor *
+                                    </label>
+                                    <input type="text" id="enquirer-org" required placeholder="e.g. Trafford Council / Prime Provider"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="enquirer-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                        Contact Name *
+                                    </label>
+                                    <input type="text" id="enquirer-name" required placeholder="e.g. Sarah Jenkins"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="enquirer-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                        Email Address *
+                                    </label>
+                                    <input type="email" id="enquirer-email" required placeholder="name@organisation.gov.uk"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="enquirer-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                        Enquiry Type *
+                                    </label>
+                                    <select id="enquirer-type" required
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent">
+                                        <option value="Framework / Tender Lot Enquiry">Framework / Tender Lot Enquiry</option>
+                                        <option value="Subcontracting Partnership">Subcontracting Partnership</option>
+                                        <option value="Spot Purchase / Individual Referral">Spot Purchase / Individual Referral</option>
+                                        <option value="SEND Home-to-School Transport">SEND Home-to-School Transport</option>
+                                        <option value="Passenger Assistant (PA) Provision">Passenger Assistant (PA) Provision</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="enquirer-message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                    Message &amp; Requirement Details *
+                                </label>
+                                <textarea id="enquirer-message" rows="4" required
+                                    placeholder="Include tender reference numbers, Greater Manchester borough lots, route requirements, or Passenger Assistant specifications..."
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full py-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-base shadow-md transition flex items-center justify-center gap-2.5">
+                                <span>Compile &amp; Send Enquiry to info@truebridgecare.co.uk</span>
+                                <i class="fa-solid fa-paper-plane text-teal-300"></i>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Banner -->
+                        <div id="form-success" class="hidden mt-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-display font-bold text-base">Your Email Draft is Ready</h4>
+                                    <p class="text-sm mt-1 leading-relaxed">
+                                        Your enquiry has been formatted for <a href="mailto:info@truebridgecare.co.uk" class="font-bold underline">info@truebridgecare.co.uk</a>. Click the button below if your email application did not open automatically.
+                                    </p>
+                                    <div class="mt-3.5 flex flex-wrap items-center gap-3">
+                                        <a id="direct-mailto-link" href="mailto:info@truebridgecare.co.uk" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider bg-emerald-700 text-white px-4 py-2.5 rounded-lg hover:bg-emerald-800 transition">
+                                            <i class="fa-solid fa-envelope"></i>
+                                            <span>Open Pre-Filled Email</span>
+                                        </a>
+                                        <button onclick="resetForm()" class="text-xs font-bold uppercase tracking-wider text-emerald-800 underline px-2 py-2">
+                                            Edit or Reset Form
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clean Corporate Footer -->
+    <footer class="bg-navy-950 text-slate-300 pt-14 pb-10 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-navy-800">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-9 h-9 rounded-lg bg-teal-700 flex items-center justify-center text-white font-bold">
+                            T
+                        </div>
+                        <span class="font-display font-extrabold text-lg text-white">
+                            Truebridge Care &amp; Support LTD
+                        </span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                        Greater Manchester specialist provider of person-centred supported passenger transport, Passenger Assistant accompaniment, and supervised social care journeys.
+                    </p>
+                    <p class="text-xs font-semibold text-teal-300">
+                        Companies House Number: 16997454
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">
+                        Registered Office &amp; Enquiries
+                    </h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-teal-400 mt-1"></i>
+                            <span>5 Scott Road, Droylsden, Manchester, England, M43 7UW</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-envelope text-teal-400"></i>
+                            <a href="mailto:info@truebridgecare.co.uk" class="text-white hover:text-amber-400 transition">
+                                info@truebridgecare.co.uk
+                            </a>
+                        </li>
+                        <li class="pt-1 text-xs text-slate-400">
+                            Non-Residential Social Care &amp; Supported Accompaniment
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">
+                        Procurement Navigation
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#care-foundation" class="hover:text-white transition">Care-Led Foundation</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Framework Service Matrix</a></li>
+                        <li><a href="#service-model" class="hover:text-white transition">4-Stage Safe Handover Protocol</a></li>
+                        <li><a href="#governance" class="hover:text-white transition">Governance &amp; Compliance</a></li>
+                        <li><button onclick="openCapabilityModal()" class="text-amber-400 hover:text-amber-300 font-semibold transition">View Supplier Capability Statement</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Truebridge Care &amp; Support LTD (Company Number: 16997454). Registered in England &amp; Wales.</p>
+                <p>5 Scott Road, Droylsden, Manchester, England, M43 7UW</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Supplier Capability Statement Modal -->
+    <div id="capability-modal" class="fixed inset-0 z-50 hidden bg-navy-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+            <!-- Modal Header -->
+            <div class="sticky top-0 bg-navy-900 text-white px-6 py-5 flex items-center justify-between border-b border-navy-800">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Company Number: 16997454 | Procurement Dossier</span>
+                    <h3 class="font-display font-extrabold text-xl">Supplier Capability Statement</h3>
+                </div>
+                <button onclick="closeCapabilityModal()" aria-label="Close Modal" class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-navy-700 text-white flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 sm:p-8 space-y-6 text-sm text-slate-700">
+                <div class="p-4 rounded-xl bg-teal-50 border border-teal-200 text-navy-900">
+                    <p class="font-bold text-base mb-1">Truebridge Care &amp; Support LTD</p>
+                    <p class="leading-relaxed">
+                        A Greater Manchester-based specialist provider of person-centred supported passenger transport and Passenger Assistant accompaniment. We deliver safe, door-to-door journeys for children and young people with SEND, looked after children, vulnerable adults, and older people across all 10 Greater Manchester boroughs.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-xl border border-slate-200 bg-alabaster">
+                        <p class="text-xs font-bold uppercase text-teal-700">Corporate Registration</p>
+                        <p class="font-bold text-navy-900 mt-1">Company Number: 16997454</p>
+                        <p class="text-xs text-slate-600 mt-1">5 Scott Road, Droylsden, Manchester, England, M43 7UW</p>
+                        <p class="text-xs text-slate-600 mt-1">
+                            Email: <a href="mailto:info@truebridgecare.co.uk" class="font-semibold text-teal-700 underline">info@truebridgecare.co.uk</a>
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-xl border border-slate-200 bg-alabaster">
+                        <p class="text-xs font-bold uppercase text-teal-700">Statutory Care Classification</p>
+                        <p class="font-bold text-navy-900 mt-1">Non-Residential Social Care &amp; Supported Accompaniment</p>
+                        <p class="text-xs text-slate-600 mt-1">Community &amp; Specialist Support Activities for SEND learners, vulnerable adults, and older people.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-base text-navy-900 mb-3">Service Scope &amp; Governance Readiness</h4>
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                            <span class="font-medium">Enhanced DBS Checks (Child &amp; Adult Workforce + Update Service)</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">Verified</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                            <span class="font-medium">Safeguarding Level 2/3 &amp; SEND / Dementia Awareness Training</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">Verified</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                            <span class="font-medium">4-Stage Door-to-Door Safe Handover Protocol</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">Operational</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
+                            <span class="font-medium">Hire &amp; Reward Fleet, Public Liability &amp; Employers' Liability Cover</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">In Place</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <button onclick="copySummaryText()" id="copy-btn" class="w-full sm:w-auto px-5 py-3 rounded-xl border border-slate-300 hover:bg-slate-50 font-semibold text-navy-900 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-copy"></i>
+                        <span>Copy Capability Summary to Clipboard</span>
+                    </button>
+                    <a href="#commissioning" onclick="closeCapabilityModal()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-center transition">
+                        Commissioning &amp; Tender Enquiries
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Visual Confirmation Toast for Clipboard Copy -->
+    <div id="copy-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden bg-navy-950 text-white px-5 py-3.5 rounded-xl shadow-2xl border border-teal-500/40 flex items-center gap-3 text-sm font-semibold">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+        <span>Capability summary copied to clipboard</span>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Toggle mobile menu drawer
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Filter service cards by category
+        function filterServices(category) {
+            const cards = document.querySelectorAll('.service-card');
+            const tabs = document.querySelectorAll('.service-tab');
+
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+                tab.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+            });
+
+            const activeTab = document.getElementById('tab-' + category);
+            if (activeTab) {
+                activeTab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                activeTab.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+            }
+
+            cards.forEach(card => {
+                const cardCategories = card.getAttribute('data-category');
+                if (category === 'all' || cardCategories.includes(category)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // Capability Statement Modal controls
+        function openCapabilityModal() {
+            document.getElementById('capability-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCapabilityModal() {
+            document.getElementById('capability-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking backdrop
+        document.getElementById('capability-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCapabilityModal();
+            }
+        });
+
+        // Copy capability summary using execCommand for iframe and browser compatibility
+        function copySummaryText() {
+            const summaryText = "Truebridge Care & Support LTD | Companies House Number: 16997454 | Registered Office: 5 Scott Road, Droylsden, Manchester, England, M43 7UW | Email: info@truebridgecare.co.uk | Service Classification: Non-Residential Social Care & Supported Accompaniment, Community & Specialist Support Activities | Services: SEND Home-to-School & Post-16 Transport, Specialist Passenger Assistant (PA) Provision, Children's & Adult Social Care Transport across all 10 Greater Manchester Boroughs.";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = summaryText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Form submission handler compiling a clean pre-formatted mailto link to info@truebridgecare.co.uk
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const org = document.getElementById('enquirer-org').value.trim();
+            const name = document.getElementById('enquirer-name').value.trim();
+            const email = document.getElementById('enquirer-email').value.trim();
+            const type = document.getElementById('enquirer-type').value;
+            const message = document.getElementById('enquirer-message').value.trim();
+
+            const subject = encodeURIComponent(`${type} - ${org}`);
+            const body = encodeURIComponent(
+                `Dear Truebridge Care & Support LTD Commissioning Team,\n\n` +
+                `Organisation / Council / Prime Contractor: ${org}\n` +
+                `Contact Name: ${name}\n` +
+                `Return Email: ${email}\n` +
+                `Enquiry Type: ${type}\n\n` +
+                `Requirement Details:\n${message}\n\n` +
+                `Kind regards,\n${name}`
+            );
+
+            const mailtoUrl = `mailto:info@truebridgecare.co.uk?subject=${subject}&body=${body}`;
+            const mailtoLink = document.getElementById('direct-mailto-link');
+            if (mailtoLink) {
+                mailtoLink.href = mailtoUrl;
+            }
+
+            document.getElementById('enquiry-form').classList.add('hidden');
+            document.getElementById('form-success').classList.remove('hidden');
+            window.location.href = mailtoUrl;
+        }
+
+        function resetForm() {
+            document.getElementById('enquiry-form').reset();
+            document.getElementById('form-success').classList.add('hidden');
+            document.getElementById('enquiry-form').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
