@@ -1,0 +1,19 @@
+{
+  "websiteOrigin": "https://truebridgecare.co.uk",
+  "backend": "https://truebridge-care-support.syed-ali-buk-0852.chatgpt.site",
+  "results": [
+    {
+      "form": "enquiries",
+      "reference": "TB-65B6E3DB",
+      "notified": true,
+      "confirmationSent": true
+    },
+    {
+      "form": "complaints",
+      "reference": "TBC-DB2524D1",
+      "notified": true,
+      "confirmationSent": true
+    }
+  ],
+  "scope": "Live cross-origin API tests. Zoho accepted both business notifications and both confirmations. Final browser tests on GitHub require the new files to be uploaded."
+}
